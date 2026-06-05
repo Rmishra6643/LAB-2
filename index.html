@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Playlist Manager</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        button { margin: 5px; padding: 10px 15px; }
+        #output { margin-top: 20px; white-space: pre-wrap; background: #f0f0f0; padding: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    
+    <h1>Music Playlist Manager</h1>
+    <button onclick="createPlaylist()">Step 1: Create Playlist</button>
+    <button onclick="showMusicStats()">Step 3: Show Stats</button>
+    <button onclick="addSongToEnd()">Step 4: Add Song to End</button>
+    <button onclick="addSongToStart()">Step 4: Add Song to Start</button>
+    <button onclick="removeLastSong()">Step 5: Remove Last Song</button>
+    <button onclick="removeFirstSong()">Step 5: Remove First Song</button>
+    <button onclick="displayAllSongsForEach()">Step 6: Display Songs (forEach)</button>
+    <button onclick="searchSong()">Step 7: Search for a Song</button>
+    <button onclick="destructureSongs()">Step 8: Destructure Songs</button>
+
+    <div id="output"></div>
+
+    <script src="script.js"></script>
+</body>
